@@ -32,9 +32,10 @@ node --version
 ```
 
 ### 🚀 Installation & License Activation
-1. Download the latest archive from the **[Releases](../../releases)** page and extract it to any folder (no installation required).
-2. Run `PyJSTaskManager.exe`. All user data is stored in `%APPDATA%\pyjs-task-manager\`.
-3. **Activation:**
+1. **License Agreement:** Before installing or activating the software, please read the **[License Agreement](./LICENSE)**. By requesting a license key, activating, or using **PyJS Task Manager**, you confirm that you have read and accepted its terms.
+2. Download the latest archive from the **[Releases](../../releases)** page and extract it to any folder (no installation required).
+3. Run `PyJSTaskManager.exe`. All user data is stored in `%APPDATA%\pyjs-task-manager\`.
+4. **Activation:**
    * On first launch, copy your **HWID** from the activation screen.
    * Send your HWID to the developer at **[lezib@mail.ru](mailto:lezib@mail.ru)** to receive a time-limited evaluation `license.key` file (terms for obtaining a permanent non-evaluation license are arranged individually with the author).
    * Click **"Select license file"** (*Выбрать файл лицензии*) and choose your `license.key`.
@@ -74,9 +75,10 @@ node --version
 ```
 
 ### 🚀 Установка и активация лицензии
-1. Скачайте архив со сборкой из раздела **[Releases](../../releases)** и распакуйте в любую папку (установка не требуется).
-2. Запустите `PyJSTaskManager.exe`. Данные и настройки хранятся в `%APPDATA%\pyjs-task-manager\`.
-3. **Активация:**
+1. **Лицензионное соглашение:** перед установкой и активацией программы обязательно ознакомьтесь с **[Лицензионным соглашением](./LICENSE)**. Запрашивая лицензионный ключ, активируя или используя **PyJS Task Manager**, вы подтверждаете, что прочитали и принимаете его условия.
+2. Скачайте архив со сборкой из раздела **[Releases](../../releases)** и распакуйте в любую папку (установка не требуется).
+3. Запустите `PyJSTaskManager.exe`. Данные и настройки хранятся в `%APPDATA%\pyjs-task-manager\`.
+4. **Активация:**
    * При первом запуске скопируйте ваш **HWID** на экране активации.
    * Отправьте HWID разработчику на почту **[lezib@mail.ru](mailto:lezib@mail.ru)**, чтобы получить тестовый файл `license.key` с ограничением по времени (условия получения постоянной нетестовой лицензии согласовываются с автором индивидуально).
    * Нажмите **«Выбрать файл лицензии»** и укажите полученный `license.key`.
