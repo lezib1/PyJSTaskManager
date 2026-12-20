@@ -14,9 +14,13 @@
 
 ### ✨ Key Features
 * **Task Management:** Create tasks for `.py` and `.js` scripts with custom names (up to 100 chars), categories (up to 9 custom task types), custom output folders, and individual or global timeouts (1–120 min).
+<img width="1911" height="1021" alt="4" src="https://github.com/user-attachments/assets/6fd2bf16-09eb-43ee-af97-08164915977d" />
 * **Execution & Live Logs:** Pass command-line arguments, stop running processes (including child processes), view real-time logs, copy output, or save logs as `log-YYYY-MM-DD.txt`.
+<img width="1913" height="993" alt="2" src="https://github.com/user-attachments/assets/2ef18210-68b7-4681-88c9-dfd56264fead" />
 * **Package Manager:** View globally installed `pip` and `npm` packages, install new ones, or force-upgrade existing packages in the background.
+<img width="1901" height="1035" alt="3" src="https://github.com/user-attachments/assets/3c3ba0c6-1f65-48c7-88f1-bea6724e79b9" />
 * **Search, Filters & Sorting:** Filter tasks by status (*Not run, Success, Warning, Failed, Running now*), script type (Python / JavaScript), or custom categories.
+<img width="1889" height="1009" alt="1" src="https://github.com/user-attachments/assets/abfa5c25-f86f-4e08-9bdd-14b594482c31" />
 * **Backups & Workspace:** Export and import tasks, task types, and global settings in a single JSON file with automatic rollback backup (`tasks.json.bak`). Set a default environment folder for quick file dialogs.
 * **Hotkeys:** `F5` to reload UI without interrupting active tasks; `Ctrl + Mouse Wheel` to zoom interface (`100%–140%`).
 
@@ -57,9 +61,13 @@ node --version
 
 ### ✨ Основные возможности
 * **Управление задачами:** создание задач для `.py` и `.js` скриптов с названиями (до 100 символов), категориями (до 9 пользовательских типов), выбором папки результатов и индивидуальным или глобальным таймаутом (1–120 мин).
+  <img width="1911" height="1021" alt="4" src="https://github.com/user-attachments/assets/6ad83102-9e19-4c7c-ac48-c8a66acbf0b8" />
 * **Запуск и логирование:** передача аргументов командной строки, принудительная остановка дерева процессов, просмотр лога в реальном времени, копирование и сохранение в `log-YYYY-MM-DD.txt`.
+<img width="1913" height="993" alt="2" src="https://github.com/user-attachments/assets/b6e1f11b-e5dd-4ea5-b9a3-f06b278ecf60" />
 * **Менеджер пакетов:** просмотр установленных глобально пакетов `pip` и `npm`, установка и принудительное обновление пакетов в фоновом режиме.
+<img width="1901" height="1035" alt="3" src="https://github.com/user-attachments/assets/0e0824ea-5776-4654-8760-2fdd35a8c4af" />
 * **Поиск, фильтры и сортировка:** фильтрация по статусам (*Не запускались, Успех, Предупреждение, Не выполнено, Работающие сейчас*), виду скрипта (Python / JavaScript) и типам задач.
+<img width="1889" height="1009" alt="1" src="https://github.com/user-attachments/assets/fe4a9b37-53b9-4802-9821-40aa4e514710" />
 * **Бэкапы и окружение:** экспорт и импорт задач, справочника типов и настроек в один JSON-файл с автоматическим созданием резервной копии (`tasks.json.bak`). Настройка общей рабочей папки для быстрого доступа к скриптам.
 * **Горячие клавиши:** `F5` — перезагрузка интерфейса без прерывания запущенных задач; `Ctrl + колесо мыши` — масштабирование интерфейса (`100%–140%`).
 
