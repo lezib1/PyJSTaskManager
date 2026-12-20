@@ -2,7 +2,7 @@
 
 ![Platform](https://shields.io/badge/Platform-Windows%2010%2F11%20(x64)-blue)
 [![Version](https://shields.io/badge/Version-0.1.0-green)](/lezib1/PyJSTaskManager/releases)
-[![License](https://shields.io/badge/License-Proprietary-orange)](/lezib1/PyJSTaskManager/blob/main/LICENSE)
+[![License](https://shields.io/badge/License-Proprietary-orange)](/LICENSE)
 
 [English](#english) | [Русский](#русский)
 
