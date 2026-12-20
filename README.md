@@ -1,8 +1,8 @@
 # PyJS Task Manager (v0.1.0)
 
-![Platform](https://shields.io)
-![Version](https://shields.io)
-![License](https://shields.io)
+![Platform](https://shields.io/Platform-Windows%2010%2F11%20(x64)-blue)
+![Version](https://shields.io/Version-0.1.0-green)
+![License](https://shields.io/License-Proprietary-orange)
 
 [English](#english) | [Русский](#русский)
 
