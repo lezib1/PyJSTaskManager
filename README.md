@@ -16,7 +16,7 @@
 * **Task Management:** Create tasks for `.py` and `.js` scripts with custom names (up to 100 chars), categories (up to 9 custom task types), custom output folders, and individual or global timeouts (1–120 min).
 <img width="1911" height="1021" alt="4" src="https://github.com/user-attachments/assets/6fd2bf16-09eb-43ee-af97-08164915977d" />
 * **Execution & Live Logs:** Pass command-line arguments, stop running processes (including child processes), view real-time logs, copy output, or save logs as `log-YYYY-MM-DD.txt`.
-<img width="1913" height="993" alt="2" src="https://github.com/user-attachments/assets/2ef18210-68b7-4681-88c9-dfd56264fead" />
+<img width="1915" height="907" alt="2" src="https://github.com/user-attachments/assets/be38d63e-4e3e-45c4-970f-da5ec1155a21" />
 * **Package Manager:** View globally installed `pip` and `npm` packages, install new ones, or force-upgrade existing packages in the background.
 <img width="1901" height="1035" alt="3" src="https://github.com/user-attachments/assets/3c3ba0c6-1f65-48c7-88f1-bea6724e79b9" />
 * **Search, Filters & Sorting:** Filter tasks by status (*Not run, Success, Warning, Failed, Running now*), script type (Python / JavaScript), or custom categories.
@@ -63,7 +63,7 @@ node --version
 * **Управление задачами:** создание задач для `.py` и `.js` скриптов с названиями (до 100 символов), категориями (до 9 пользовательских типов), выбором папки результатов и индивидуальным или глобальным таймаутом (1–120 мин).
   <img width="1911" height="1021" alt="4" src="https://github.com/user-attachments/assets/6ad83102-9e19-4c7c-ac48-c8a66acbf0b8" />
 * **Запуск и логирование:** передача аргументов командной строки, принудительная остановка дерева процессов, просмотр лога в реальном времени, копирование и сохранение в `log-YYYY-MM-DD.txt`.
-<img width="1913" height="993" alt="2" src="https://github.com/user-attachments/assets/b6e1f11b-e5dd-4ea5-b9a3-f06b278ecf60" />
+<img width="1915" height="907" alt="2" src="https://github.com/user-attachments/assets/2bbb9295-34bb-4ae0-9644-b46b7cf15a82" />
 * **Менеджер пакетов:** просмотр установленных глобально пакетов `pip` и `npm`, установка и принудительное обновление пакетов в фоновом режиме.
 <img width="1901" height="1035" alt="3" src="https://github.com/user-attachments/assets/0e0824ea-5776-4654-8760-2fdd35a8c4af" />
 * **Поиск, фильтры и сортировка:** фильтрация по статусам (*Не запускались, Успех, Предупреждение, Не выполнено, Работающие сейчас*), виду скрипта (Python / JavaScript) и типам задач.
