@@ -53,6 +53,8 @@ node --version
 * **Developer:** Aleksey Orlovskiy
 * **Email:** [lezib@mail.ru](mailto:lezib@mail.ru) (include your **HWID** and app version `v0.1.0` when requesting an evaluation key, renewal, or permanent license).
 
+> *PyJS Task Manager is an independent project and is not affiliated with the Python Software Foundation or the OpenJS Foundation (Node.js).*
+
 ---
 
 ## Русский
@@ -99,3 +101,5 @@ node --version
 ### 👤 Автор и поддержка
 * **Разработчик:** Aleksey Orlovskiy
 * **Почта для связи:** [lezib@mail.ru](mailto:lezib@mail.ru) (при обращении по вопросам тестовой или постоянной лицензии указывайте ваш **HWID** из раздела *Настройки → Лицензия* и версию `v0.1.0`).
+
+> *PyJS Task Manager является независимым проектом и не связан с Python Software Foundation или OpenJS Foundation (Node.js).*
