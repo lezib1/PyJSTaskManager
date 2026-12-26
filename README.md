@@ -21,7 +21,7 @@
 <img width="1901" height="1035" alt="3" src="https://github.com/user-attachments/assets/3c3ba0c6-1f65-48c7-88f1-bea6724e79b9" />
 * **Search, Filters & Sorting:** Filter tasks by status (*Not run, Success, Warning, Failed, Running now*), script type (Python / JavaScript), or custom categories.
 <img width="1889" height="1009" alt="1" src="https://github.com/user-attachments/assets/abfa5c25-f86f-4e08-9bdd-14b594482c31" />
-* **Backups & Workspace:** Export and import tasks, task types, and global settings in a single JSON file with automatic rollback backup (`tasks.json.bak`). Set a default environment folder for quick file dialogs.
+* **Backups & Workspace:** Export and import tasks, task types, and global settings in a single JSON file with automatic rollback backup (`tasks.json.bak / tasks.json.pre-import.json`). Set a default environment folder for quick file dialogs.
 * **Hotkeys:** `F5` to reload UI without interrupting active tasks; `Ctrl + Mouse Wheel` to zoom interface (`100%–140%`).
 
 ### 📋 System Requirements
@@ -70,7 +70,7 @@ node --version
 <img width="1901" height="1035" alt="3" src="https://github.com/user-attachments/assets/0e0824ea-5776-4654-8760-2fdd35a8c4af" />
 * **Поиск, фильтры и сортировка:** фильтрация по статусам (*Не запускались, Успех, Предупреждение, Не выполнено, Работающие сейчас*), виду скрипта (Python / JavaScript) и типам задач.
 <img width="1889" height="1009" alt="1" src="https://github.com/user-attachments/assets/fe4a9b37-53b9-4802-9821-40aa4e514710" />
-* **Бэкапы и окружение:** экспорт и импорт задач, справочника типов и настроек в один JSON-файл с автоматическим созданием резервной копии (`tasks.json.bak`). Настройка общей рабочей папки для быстрого доступа к скриптам.
+* **Бэкапы и окружение:** экспорт и импорт задач, справочника типов и настроек в один JSON-файл с автоматическим созданием резервной копии (`tasks.json.bak / tasks.json.pre-import.json`). Настройка общей рабочей папки для быстрого доступа к скриптам.
 * **Горячие клавиши:** `F5` — перезагрузка интерфейса без прерывания запущенных задач; `Ctrl + колесо мыши` — масштабирование интерфейса (`100%–140%`).
 
 ### 📋 Системные требования
