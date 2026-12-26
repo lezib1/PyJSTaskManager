@@ -1,4 +1,4 @@
-# PyJS Task Manager (v0.1.0)
+# PyJS Task Manager
 
 ![Platform](https://shields.io/badge/Platform-Windows%2010%2F11%20(x64)-blue)
 [![Version](https://shields.io/badge/Version-0.1.0-green)](/../../releases)
